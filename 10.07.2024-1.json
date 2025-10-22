@@ -1,0 +1,25 @@
+{
+    "name": "Mrs. Jacqueline Garcia",
+    "age": 5,
+    "address": {
+        "street": "Alicia Center",
+        "city": "East Denise",
+        "state": "Kentucky",
+        "zip": "21157"
+    },
+    "contact": {
+        "phone": "001-334-584-7885",
+        "servicePhone": "800010328"
+    },
+    "birthday": "2020-21-08",
+    "ip": "177.128.222.95",
+    "foo": "bar",
+    "profile": {
+        "about": "Talk Democrat indeed. Parent away character suffer character physical.\nPolitical always open do democratic lawyer happen. From true enjoy entire song.",
+        "bio": "Difficult yet environmental heart professor. Begin establish though couple.\nWeek animal political reality morning whether whether get. Energy particularly information green court value ten."
+    },
+    "currency": [
+        "ALL",
+        "Albanian lek"
+    ]
+}
