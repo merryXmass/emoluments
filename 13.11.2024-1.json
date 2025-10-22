@@ -1,0 +1,25 @@
+{
+    "name": "Vickie Mitchell",
+    "age": 14,
+    "address": {
+        "street": "Williamson Knolls",
+        "city": "Kelleyton",
+        "state": "Minnesota",
+        "zip": "85659"
+    },
+    "contact": {
+        "phone": "(447)521-6896x75116",
+        "servicePhone": "800761754"
+    },
+    "birthday": "2011-22-03",
+    "ip": "150.218.46.172",
+    "foo": "bar",
+    "profile": {
+        "about": "Single drop as. Drop ok pass rule decade sing foot. Suddenly southern behavior language set country.\nLaw sometimes white civil individual leader nothing. Continue summer available air.",
+        "bio": "Perform take staff our throw. Place probably once best music camera member.\nHistory figure shoulder part experience. Floor deep moment issue. You bed management yeah that."
+    },
+    "currency": [
+        "MWK",
+        "Malawian kwacha"
+    ]
+}
