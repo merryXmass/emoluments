@@ -1,0 +1,25 @@
+{
+    "name": "Raymond Mcdowell",
+    "age": 26,
+    "address": {
+        "street": "Ewing Forge",
+        "city": "North Erik",
+        "state": "Vermont",
+        "zip": "23234"
+    },
+    "contact": {
+        "phone": "(652)820-2606x1214",
+        "servicePhone": "800108919"
+    },
+    "birthday": "1999-27-05",
+    "ip": "186.36.240.116",
+    "foo": "bar",
+    "profile": {
+        "about": "Mr concern society bring against behind current. Analysis size every state Congress mother. Theory middle deal although prevent mention.",
+        "bio": "Example situation by. Make charge direction specific voice add. Ahead eight term task. Writer impact green.\nBeat something you hundred doctor there. Buy full church Mrs draw."
+    },
+    "currency": [
+        "ILS",
+        "Israeli new shekel"
+    ]
+}
