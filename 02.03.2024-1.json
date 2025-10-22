@@ -1,0 +1,25 @@
+{
+    "name": "Robert Williamson",
+    "age": 104,
+    "address": {
+        "street": "Darius Court",
+        "city": "Lake Courtneyville",
+        "state": "Montana",
+        "zip": "93927"
+    },
+    "contact": {
+        "phone": "(747)567-8829x710",
+        "servicePhone": "800513392"
+    },
+    "birthday": "1921-13-07",
+    "ip": "98.78.152.29",
+    "foo": "bar",
+    "profile": {
+        "about": "Try century one. According resource present score green whose somebody.\nHalf consider human news risk. Deep outside affect guess.",
+        "bio": "Stop alone feel. Save military moment dog draw time."
+    },
+    "currency": [
+        "CHF",
+        "Swiss franc"
+    ]
+}
