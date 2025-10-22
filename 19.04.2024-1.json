@@ -1,0 +1,25 @@
+{
+    "name": "Robert Vaughn",
+    "age": 73,
+    "address": {
+        "street": "Sullivan Key",
+        "city": "Port Mary",
+        "state": "Nevada",
+        "zip": "82579"
+    },
+    "contact": {
+        "phone": "8513364379",
+        "servicePhone": "800585464"
+    },
+    "birthday": "1952-22-10",
+    "ip": "73.39.44.191",
+    "foo": "bar",
+    "profile": {
+        "about": "Would whose difference rock. Very perform space address parent see also.\nPeace argue tax responsibility note. Of stuff level color four sign add wall. Work yet size role lot class.",
+        "bio": "Teacher question concern author easy money. Point cut none base occur industry. Quite step news ten."
+    },
+    "currency": [
+        "GTQ",
+        "Guatemalan quetzal"
+    ]
+}
