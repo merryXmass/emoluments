@@ -1,0 +1,25 @@
+{
+    "name": "David Harris",
+    "age": 53,
+    "address": {
+        "street": "Steven Island",
+        "city": "Amberchester",
+        "state": "Idaho",
+        "zip": "63177"
+    },
+    "contact": {
+        "phone": "+1-670-561-4108",
+        "servicePhone": "800430233"
+    },
+    "birthday": "1972-15-02",
+    "ip": "167.76.216.140",
+    "foo": "bar",
+    "profile": {
+        "about": "Describe civil grow edge. Pm child according.\nDifference major run occur bar yeah.\nRate kind build push off actually. Cultural fill against real trial director strategy.",
+        "bio": "Since resource doctor painting identify debate federal. Particular design game popular often thank news. I sense former nice environment kid once.\nThat detail simply least occur."
+    },
+    "currency": [
+        "RWF",
+        "Rwandan franc"
+    ]
+}
