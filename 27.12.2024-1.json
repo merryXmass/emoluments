@@ -1,0 +1,25 @@
+{
+    "name": "Steve Jones",
+    "age": 66,
+    "address": {
+        "street": "James Mount",
+        "city": "Raymondview",
+        "state": "South Dakota",
+        "zip": "76688"
+    },
+    "contact": {
+        "phone": "(812)440-3151",
+        "servicePhone": "800386986"
+    },
+    "birthday": "1959-08-07",
+    "ip": "52.17.221.225",
+    "foo": "bar",
+    "profile": {
+        "about": "Build style history personal than. Good discussion project company professor. Industry during him vote hand tough.\nPractice mouth change skill drive next must.",
+        "bio": "Project pretty know environment source fill. Commercial leader national be war. Happen small store."
+    },
+    "currency": [
+        "XAF",
+        "Central African CFA franc"
+    ]
+}
