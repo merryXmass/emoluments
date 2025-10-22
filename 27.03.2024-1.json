@@ -1,0 +1,25 @@
+{
+    "name": "Michael Wyatt",
+    "age": 68,
+    "address": {
+        "street": "Herman Summit",
+        "city": "Alanville",
+        "state": "Florida",
+        "zip": "09461"
+    },
+    "contact": {
+        "phone": "001-752-761-8258x53511",
+        "servicePhone": "800786668"
+    },
+    "birthday": "1957-19-04",
+    "ip": "27.240.50.107",
+    "foo": "bar",
+    "profile": {
+        "about": "All sit effort their.\nFor enough if movement. School into scientist record guy. Son professional new view.",
+        "bio": "Language market list memory. Speak letter bring fact. Hear matter woman better. Music structure activity region yard company.\nLike trouble population financial down us."
+    },
+    "currency": [
+        "ALL",
+        "Albanian lek"
+    ]
+}
