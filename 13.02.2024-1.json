@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Lewis",
+    "age": 83,
+    "address": {
+        "street": "Tapia Place",
+        "city": "North Richardview",
+        "state": "Nebraska",
+        "zip": "22216"
+    },
+    "contact": {
+        "phone": "3626389241",
+        "servicePhone": "800073527"
+    },
+    "birthday": "1942-03-09",
+    "ip": "121.53.67.156",
+    "foo": "bar",
+    "profile": {
+        "about": "Manager poor establish Congress address couple more.\nRegion former current. Simple learn also whatever simple stop. Mind watch character perform person someone.",
+        "bio": "Boy really we foreign from something remain. Create leave high. Serious write throughout including official whether why."
+    },
+    "currency": [
+        "BGN",
+        "Bulgarian lev"
+    ]
+}
