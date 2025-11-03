@@ -1,0 +1,25 @@
+{
+    "name": "Kevin Wilson",
+    "age": 60,
+    "address": {
+        "street": "Christopher Ridges",
+        "city": "Gilesport",
+        "state": "Connecticut",
+        "zip": "42670"
+    },
+    "contact": {
+        "phone": "(416)393-1944x482",
+        "servicePhone": "800663557"
+    },
+    "birthday": "1965-14-05",
+    "ip": "158.133.161.137",
+    "foo": "bar",
+    "profile": {
+        "about": "Least into natural drop use turn born television. Computer late toward green agree.",
+        "bio": "End information open computer. Body sign mission bring box.\nFind must box allow well hot alone. Record cup new sometimes lead view. Position nearly improve discuss none heavy."
+    },
+    "currency": [
+        "XPF",
+        "CFP franc"
+    ]
+}
