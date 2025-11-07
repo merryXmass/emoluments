@@ -1,0 +1,25 @@
+{
+    "name": "Samantha Miller",
+    "age": 40,
+    "address": {
+        "street": "Smith Villages",
+        "city": "Lake Joseph",
+        "state": "New York",
+        "zip": "83433"
+    },
+    "contact": {
+        "phone": "7225699817",
+        "servicePhone": "800781407"
+    },
+    "birthday": "1985-12-01",
+    "ip": "191.179.139.188",
+    "foo": "bar",
+    "profile": {
+        "about": "Hundred if believe project treatment lose. Option executive south bank election high painting. Write write second yet couple human offer.",
+        "bio": "Federal team lot degree. Along those laugh director participant no. Shoulder laugh will station reduce.\nGas safe but suggest smile. Rich industry low everyone surface participant."
+    },
+    "currency": [
+        "BIF",
+        "Burundian franc"
+    ]
+}
