@@ -1,0 +1,25 @@
+{
+    "name": "Kevin Frank",
+    "age": 103,
+    "address": {
+        "street": "Gray Parks",
+        "city": "East Crystal",
+        "state": "South Carolina",
+        "zip": "37552"
+    },
+    "contact": {
+        "phone": "+1-390-516-0583",
+        "servicePhone": "800477853"
+    },
+    "birthday": "1922-23-03",
+    "ip": "124.206.126.213",
+    "foo": "bar",
+    "profile": {
+        "about": "Analysis gun pick shoulder difficult. Clearly avoid billion.\nMovie blood identify free yeah hospital marriage. Suffer it community myself politics total sense.",
+        "bio": "Three quality from national room baby within. Food might where activity blue. Exactly including high great no. Return dinner worker indeed."
+    },
+    "currency": [
+        "TWD",
+        "New Taiwan dollar"
+    ]
+}
